@@ -1,40 +1,43 @@
-# NOZ · Tanda 1 · desembre 2026
+# NOZ · Tandes 1 i 2 · desembre 2026
 
 Arxius: Drive, NOZ › Marketing › NOZ_Contingut_2026-12.
 
 ## Calendari proposat
 
+Primer va la tanda nova (`00_NOU_Cartells-i-3D`); de la primera en queden només les peces que donen ritme.
+
 | Dia | Peça | Text de la publicació |
 | --- | --- | --- |
-| Dl 28 des | Reel `R2_que-te-ha-pasado` | Las tres preguntas de siempre. ¿Cuál te han hecho a ti? |
-| Dt 29 des | Story `S1_enquesta` | Adhesiu d'enquesta: «Sí» / «Ya lo hago» |
-| Dc 30 des | Feed `01_no-me-he-roto-la-nariz` | La respuesta corta: es una tira nasal. La larga: también. Tiras NOZ en el enlace de la bio. |
-| Dj 31 des | Feed `08_ya-estan-aqui` | Las primeras bolsas ya están en casa. 30 tiras, 23,90 €, envío gratis en España. nozbalance.com |
-| Ds 2 gen | Carrusel `como-se-pone` | Limpia. Despega. Pega. Guárdalo para mañana. |
-| Dl 4 gen | Reel `R1_tira-pega-entrena` | Tira. Pega. Entrena. Ya no hay más pasos. |
-| Dt 5 gen | Feed `02_ultima-serie` | Etiqueta a quien siempre dice que es la última. |
-| Dc 6 gen | Story `S2_troba-la` | Adhesiu de lliscador o pregunta: «¿Cuánto has tardado?» |
-| Dj 7 gen | Reel `R3_una-esta-al-reves` | Una de estas tiras va a su aire. Di fila y columna. |
-| Dg 10 gen | Feed `06_medalla` | Domingo de carrera, foto obligatoria. |
-| Dl 11 gen | Feed `07_no-es-una-tirita` | Aunque lo parezca. Aunque lo diga tu madre. |
-| Dc 13 gen | Feed `05_escrito-a-mano` | 16 tiras y bastante paciencia. |
-| Dv 15 gen | Reel `R4_la-noche-antes` | Lo que se prepara la noche antes no se negocia por la mañana. |
-| Ds 16 gen | Feed `09_el-kit` | ¿Qué falta en esta foto? |
-| Dl 18 gen | Feed `03_silencio` | Diez segundos antes de empezar. |
+| Dl 28 des | Reel `R5_tira-pega-entrena-3D` | Tira. Pega. Entrena. |
+| Dt 29 des | Feed `C1_que-miras` | Sí, llevo algo en la nariz. Siguiente pregunta. |
+| Dc 30 des | Feed `O1_hoy-toca-nariz` | Lunes pecho, martes pierna. ¿Y la nariz para cuándo? |
+| Dj 31 des | Story `S1_enquesta` | Adhesiu d'enquesta: «Sí» / «Ya lo hago» |
+| Ds 2 gen | Feed `C3_no-es-una-tirita` | Aunque lo parezca. Aunque lo diga tu madre. |
+| Dl 4 gen | Feed `O2_solo-faltas-tu` | La kettlebell ya la lleva puesta. |
+| Dt 5 gen | Reel `R2_que-te-ha-pasado` | Las tres preguntas de siempre. ¿Cuál te han hecho a ti? |
+| Dj 7 gen | Feed `C2_no-molestar` | Diez segundos antes de empezar. |
+| Ds 9 gen | Feed `O3_la-pista-mas-corta` | Seis calles y ninguna excusa. |
+| Dg 10 gen | Feed `C4_medalla-al-cuello` | Domingo de carrera, foto obligatoria. |
+| Dt 12 gen | Carrusel `como-se-pone` | Limpia. Despega. Pega. Guárdalo para mañana. |
+| Dj 14 gen | Feed `O4_30-tiras-30-entrenos` | Una bolsa, 30 tiras. 23,90 €, envío gratis en España. |
+| Ds 16 gen | Reel `R3_una-esta-al-reves` | Una de estas tiras va a su aire. Di fila y columna. |
+| Dl 18 gen | Feed `O5_sin-podio` | El martes a las siete de la mañana nadie reparte medallas. |
 
-Alternatives: `04_una-esta-al-reves` (versió foto del Reel 3) i story `S3_link` amb adhesiu d'enllaç al producte.
+Stories: les versions `_9x16` de cada cartell. Reserva: la resta de la tanda 1.
 
 ## Anuncis (Meta)
 
-Cada un en 9:16 i 4:5. Botó: Comprar. Enllaç: `https://nozbalance.com/products/noz-sport-tiras-nasales?utm_source=meta&utm_medium=paid&utm_campaign=prospeccion&utm_content={{ad.name}}`
+Cada un en 9:16 i 4:5 (d'A4 i A5, el 4:5 és `O1` i `O2`). Botó: Comprar. Enllaç: `https://nozbalance.com/products/noz-sport-tiras-nasales?utm_source=meta&utm_medium=paid&utm_campaign=prospeccion&utm_content={{ad.name}}`
 
 | Anunci | Text principal | Titular |
 | --- | --- | --- |
 | `A1_tira-pega-entrena` | Tira. Pega. Entrena. 30 tiras nasales en una bolsa por 23,90 €. Envío gratis en España. | NOZ · Tiras nasales |
 | `A2_no-me-he-roto-la-nariz` | No es una tirita y no me ha pasado nada. Es una tira nasal para entrenar. 30 por bolsa, 23,90 €. | No, no me he roto la nariz |
+| `A4_hoy-toca-nariz` | Hoy toca nariz. 30 tiras nasales por 23,90 €. Envío gratis en España. | Hoy toca nariz |
+| `A5_solo-faltas-tu` | La kettlebell ya la lleva. 30 tiras nasales por 23,90 €, envío gratis en España. | Ya solo faltas tú |
 | `A3_tres-narices` | Gente que entrena, con la suya puesta. 30 tiras, 23,90 €, envío gratis en España. | Tres narices. Una tira. |
 
-Vídeo: `R1` i `R2` també serveixen com a anunci. `R4`, `06` i `09`, només orgànic: s'hi veuen marques d'altri.
+Vídeo: `R1` i `R2` també serveixen com a anunci. `R4`, `06`, `09` i `C4`, només orgànic: s'hi veuen marques d'altri o material de cursa.
 
 ## Activacions (propostes, encara sense material)
 

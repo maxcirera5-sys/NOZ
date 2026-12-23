@@ -6,7 +6,9 @@ Tot l'equip llegeix això abans de fer res.
 La gent veu una tira al nas i pregunta. NOZ respon amb humor sec i cares reals. La tira és l'única cosa de color.
 
 ## Look
-- Foto real en blanc i negre; l'únic color és el verd `#C6FF00` de la tira. Es fa amb `estudi/prepara_fotos.py`.
+- **Cartell**: persona real retallada, trama de punts, vora blanca, fons pla i cinta inclinada amb el text. La tira sempre neta i en color. `estudi/trama.py` + `estudi/tanda2.mjs`.
+- **Objecte 3D**: la tira convertida en una altra cosa (halter, pista, medalla) sobre verd o gris. `estudi/escenes3d.py`.
+- Una foto en blanc i negre amb un titular a sobre no és prou: cada peça ha de tenir una idea que es vegi sense llegir. (La persona va trobar poc creativa la tanda 1.)
 - Colors: `#C6FF00`, `#FFFFFF`, `#E5E5E5`, `#0B0B0B`. Una peça tota verda de cada quatre o cinc, per donar ritme a la graella.
 - Titulars: Titillium Black inclinada, en majúscules, màxim 7 paraules. Text petit: Inter, una sola frase.
 - Mai retocar la cara de ningú ni generar persones, testimonis o resultats amb IA. La IA serveix per a fons, producte i animació.
@@ -47,5 +49,11 @@ Castellà, de tu, frases curtes. Humor de vestidor. Parlem d'entrenar, no de sal
 python marketing/estudi/prepara_fotos.py <originals> <treball>/img
 node   marketing/estudi/peces.mjs   <treball> <sortida> [filtre]
 python marketing/estudi/videos.py   <treball> <clips>  <sortida>/reels
+python marketing/estudi/trama.py <retall.png> <renders>/p_<foto>.png <x0> <y0> <x1> <y1> 13 <treball>/tires.json
+python marketing/estudi/escenes3d.py <treball> <renders> <escena> 1080 1350 72      # Python 3.11, bpy 4.2.0
+node   marketing/estudi/tanda2.mjs <treball> <renders> <sortida> [filtre]
+python marketing/estudi/reel3d.py  <treball> <renders> <sortida> <reel.mp4>
 ```
+Els retalls surten de `@imgly/background-removal-node` (local, sense pujar cares enlloc). `tires.json` té el contorn de la tira de cada foto, marcat a mà.
+
 A `<treball>` hi ha d'haver també `logo_lima.png`, `logo_negre.png` i les fonts Titillium Web (`@fontsource/titillium-web`). El connector de Drive no baixa fitxers de més de 10 MB.
